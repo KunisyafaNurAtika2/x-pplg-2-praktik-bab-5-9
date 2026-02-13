@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link
+    href="bootstrap-5.3.8-dist/css/bootstrap.css"
+    rel="stylesheet"
+    />
+</head>
+<body>
+    <div class="card">
+  <div class="card-header">Informasi Penting</div>
+  <div class="card-body">
+    <p class="card-text">Isi utama card ditulis di sini.</p>
+  </div>
+  <div class="card-footer text-muted">Catatan tambahan</div>
+</div>    
+</body>
+</html>
